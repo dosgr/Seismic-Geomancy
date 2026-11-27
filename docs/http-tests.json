@@ -1,0 +1,120 @@
+{
+  "initial_request": {
+    "status": 200,
+    "source": "USGS",
+    "events": 8
+  },
+  "parallel_warm_cache": {
+    "requests": 24,
+    "digests": 1
+  },
+  "protected_http": {
+    "php.ini": [
+      403,
+      403
+    ],
+    ".user.ini": [
+      403,
+      403
+    ],
+    "_private/INSTALL-cPanel.md": [
+      403,
+      403
+    ],
+    "_private/": [
+      403,
+      403
+    ],
+    "_private/.htaccess": [
+      403,
+      403
+    ],
+    "_private/config.php": [
+      403,
+      403
+    ],
+    "_private/seismic.php": [
+      403,
+      403
+    ],
+    "_private/monitor.php": [
+      403,
+      403
+    ],
+    "_private/runtime/": [
+      403,
+      403
+    ],
+    "_private/runtime/cache.php": [
+      403,
+      403
+    ],
+    "_private/runtime/attempt.php": [
+      403,
+      403
+    ],
+    "_private/runtime/refresh.lock": [
+      403,
+      403
+    ],
+    "_private/runtime/monitor.php": [
+      403,
+      403
+    ]
+  },
+  "protected_https": {
+    "php.ini": [
+      403,
+      403
+    ],
+    ".user.ini": [
+      403,
+      403
+    ],
+    "_private/INSTALL-cPanel.md": [
+      403,
+      403
+    ],
+    "_private/": [
+      403,
+      403
+    ],
+    "_private/.htaccess": [
+      403,
+      403
+    ],
+    "_private/config.php": [
+      403,
+      403
+    ],
+    "_private/seismic.php": [
+      403,
+      403
+    ],
+    "_private/monitor.php": [
+      403,
+      403
+    ],
+    "_private/runtime/": [
+      403,
+      403
+    ],
+    "_private/runtime/cache.php": [
+      403,
+      403
+    ],
+    "_private/runtime/attempt.php": [
+      403,
+      403
+    ],
+    "_private/runtime/refresh.lock": [
+      403,
+      403
+    ],
+    "_private/runtime/monitor.php": [
+      403,
+      403
+    ]
+  },
+  "overrides_disabled": "API fails closed; private PHP entry points and guarded storage return empty 404"
+}

@@ -1,0 +1,19 @@
+# Protect the private subtree before dispatching public requests.
+RewriteEngine On
+RewriteRule ^_private(?:/|$) - [F,END,NC]
+RewriteRule ^api/snapshot\.php$ - [E=SG_PROTECTED_INSTALL:1]
+
+<FilesMatch "^(\.htaccess|\.user\.ini|php\.ini)$">
+  Require all denied
+</FilesMatch>
+
+DirectoryIndex index.html
+Options -Indexes
+AddType text/javascript .mjs
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "geolocation=(), camera=(), microphone=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+</IfModule>

@@ -1,0 +1,622 @@
+{
+  "charts": 65536,
+  "profiles": 66,
+  "general": 1,
+  "independentTopics": 67,
+  "structures": 1288480,
+  "signatures": 1127748,
+  "candidateHistorical": 184,
+  "historicalInDetail": 166,
+  "historicalInNarrative": 166,
+  "detailsIds": [
+    "C024",
+    "C025",
+    "C028",
+    "C032",
+    "C036",
+    "C042",
+    "C043",
+    "C046",
+    "C048",
+    "C049",
+    "C051",
+    "C053",
+    "C056",
+    "C058",
+    "C059",
+    "C063",
+    "C066",
+    "C069",
+    "C071",
+    "C073",
+    "C074",
+    "C077",
+    "C079",
+    "C080",
+    "C081",
+    "C083",
+    "C094",
+    "FH-0-02",
+    "FH-0-03",
+    "FH-0-04",
+    "FH-0-05",
+    "FH-0-11",
+    "FH-1-02",
+    "FH-1-09",
+    "FH-2-02",
+    "FH-2-09",
+    "FH-3-02",
+    "FH-3-03",
+    "FH-3-04",
+    "FH-3-10",
+    "FH-4-11",
+    "FH-5-03",
+    "FH-5-04",
+    "FH-5-08",
+    "FH-5-09",
+    "FH-5-10",
+    "FH-5-11",
+    "FH-6-02",
+    "FH-6-03",
+    "FH-6-05",
+    "FH-6-09",
+    "FH-6-10",
+    "FH-6-11",
+    "FH-7-02",
+    "FH-7-09",
+    "FH-8-02",
+    "FH-8-04",
+    "FH-8-09",
+    "FH-8-10",
+    "FH-9-10",
+    "FH-A-02",
+    "FH-A-04",
+    "FH-A-09",
+    "FH-A-11",
+    "FH-B-02",
+    "FH-B-03",
+    "FH-B-10",
+    "FH-B-11",
+    "FH-C-02",
+    "FH-C-04",
+    "FH-C-09",
+    "FH-C-10",
+    "FH-C-11",
+    "FH-F-02",
+    "FH-F-03",
+    "FH-F-09",
+    "FH-F-11",
+    "T-0-05-mission-ordinary-messengers",
+    "T-0-08-estate-contested-loss",
+    "T-1-03-travel-difficult",
+    "T-1-04-resources-deterioration",
+    "T-1-05-recognition-absent",
+    "T-1-06-helpers-loyal-slow",
+    "T-1-08-estate-valuable",
+    "T-1-10-role-short-tenure",
+    "T-1-11-friends-scarce",
+    "T-2-03-travel-few-tiring",
+    "T-2-04-resources-small-estate",
+    "T-2-05-message-misleading",
+    "T-2-05-recognition-absent",
+    "T-2-08-estate-small-contested",
+    "T-2-10-role-low-standing",
+    "T-2-11-friends-inconstant",
+    "T-3-05-message-credible",
+    "T-3-05-mission-success-with-effort",
+    "T-3-06-helpers-reliable",
+    "T-3-08-estate-valuable",
+    "T-3-09-return-comes",
+    "T-3-09-study-sound",
+    "T-3-09-travel-slow-overland",
+    "T-3-11-friends-dependable",
+    "T-4-03-travel-difficult",
+    "T-4-04-resources-deterioration",
+    "T-4-08-estate-none",
+    "T-5-02-resources-large-gain",
+    "T-5-05-message-credible",
+    "T-5-05-mission-beneficial",
+    "T-5-06-helpers-productive",
+    "T-5-09-return-prompt",
+    "T-5-09-study-sound",
+    "T-6-04-resources-moderate-estate",
+    "T-6-05-message-credible",
+    "T-6-06-helpers-reliable",
+    "T-6-08-estate-small",
+    "T-6-09-return-delayed",
+    "T-7-04-resources-valuable-estate",
+    "T-7-05-message-credible",
+    "T-7-05-recognition-high",
+    "T-7-06-helpers-numerous",
+    "T-7-08-estate-valuable",
+    "T-7-09-return-prompt",
+    "T-7-10-role-gainful",
+    "T-7-11-friends-increasing",
+    "T-8-03-travel-pleasant",
+    "T-8-05-message-credible",
+    "T-8-05-mission-honoured",
+    "T-8-06-helpers-productive",
+    "T-8-08-estate-valuable",
+    "T-8-09-study-quick-understanding",
+    "T-8-11-friends-increasing",
+    "T-9-02-resources-scarce",
+    "T-9-03-travel-difficult",
+    "T-9-04-resources-absent-estate",
+    "T-9-05-message-misleading",
+    "T-9-06-helpers-unproductive",
+    "T-9-08-estate-none",
+    "T-9-11-friends-absent",
+    "T-A-03-travel-none",
+    "T-A-05-message-misleading",
+    "T-A-05-recognition-absent",
+    "T-A-06-helpers-costly",
+    "T-A-08-estate-depleted",
+    "T-A-10-role-costly",
+    "T-B-04-resources-small-fertile",
+    "T-B-05-mission-absent",
+    "T-B-06-helpers-productive",
+    "T-B-08-estate-small-sufficient",
+    "T-B-09-travel-few",
+    "T-C-03-travel-difficulty-passed",
+    "T-C-05-mission-esteem-little-gain",
+    "T-C-05-recognition-brief",
+    "T-C-06-helpers-loyal-slow",
+    "T-C-08-estate-hard-claim",
+    "T-C-09-study-unfinished",
+    "T-D-03-travel-difficult",
+    "T-D-04-resources-disputed-holdings",
+    "T-D-06-helpers-productive",
+    "T-D-08-estate-none",
+    "T-D-09-travel-difficulty-passed",
+    "T-D-10-role-unstable-power",
+    "T-D-11-friends-conditional-favour",
+    "T-F-04-resources-productive-land",
+    "T-F-05-mission-distant",
+    "T-F-06-helpers-productive",
+    "T-F-08-estate-valuable",
+    "T-F-09-study-language-education"
+  ],
+  "narrativeIds": [
+    "C024",
+    "C025",
+    "C028",
+    "C032",
+    "C036",
+    "C042",
+    "C043",
+    "C046",
+    "C048",
+    "C049",
+    "C051",
+    "C053",
+    "C056",
+    "C058",
+    "C059",
+    "C063",
+    "C066",
+    "C069",
+    "C071",
+    "C073",
+    "C074",
+    "C077",
+    "C079",
+    "C080",
+    "C081",
+    "C083",
+    "C094",
+    "FH-0-02",
+    "FH-0-03",
+    "FH-0-04",
+    "FH-0-05",
+    "FH-0-11",
+    "FH-1-02",
+    "FH-1-09",
+    "FH-2-02",
+    "FH-2-09",
+    "FH-3-02",
+    "FH-3-03",
+    "FH-3-04",
+    "FH-3-10",
+    "FH-4-11",
+    "FH-5-03",
+    "FH-5-04",
+    "FH-5-08",
+    "FH-5-09",
+    "FH-5-10",
+    "FH-5-11",
+    "FH-6-02",
+    "FH-6-03",
+    "FH-6-05",
+    "FH-6-09",
+    "FH-6-10",
+    "FH-6-11",
+    "FH-7-02",
+    "FH-7-09",
+    "FH-8-02",
+    "FH-8-04",
+    "FH-8-09",
+    "FH-8-10",
+    "FH-9-10",
+    "FH-A-02",
+    "FH-A-04",
+    "FH-A-09",
+    "FH-A-11",
+    "FH-B-02",
+    "FH-B-03",
+    "FH-B-10",
+    "FH-B-11",
+    "FH-C-02",
+    "FH-C-04",
+    "FH-C-09",
+    "FH-C-10",
+    "FH-C-11",
+    "FH-F-02",
+    "FH-F-03",
+    "FH-F-09",
+    "FH-F-11",
+    "T-0-05-mission-ordinary-messengers",
+    "T-0-08-estate-contested-loss",
+    "T-1-03-travel-difficult",
+    "T-1-04-resources-deterioration",
+    "T-1-05-recognition-absent",
+    "T-1-06-helpers-loyal-slow",
+    "T-1-08-estate-valuable",
+    "T-1-10-role-short-tenure",
+    "T-1-11-friends-scarce",
+    "T-2-03-travel-few-tiring",
+    "T-2-04-resources-small-estate",
+    "T-2-05-message-misleading",
+    "T-2-05-recognition-absent",
+    "T-2-08-estate-small-contested",
+    "T-2-10-role-low-standing",
+    "T-2-11-friends-inconstant",
+    "T-3-05-message-credible",
+    "T-3-05-mission-success-with-effort",
+    "T-3-06-helpers-reliable",
+    "T-3-08-estate-valuable",
+    "T-3-09-return-comes",
+    "T-3-09-study-sound",
+    "T-3-09-travel-slow-overland",
+    "T-3-11-friends-dependable",
+    "T-4-03-travel-difficult",
+    "T-4-04-resources-deterioration",
+    "T-4-08-estate-none",
+    "T-5-02-resources-large-gain",
+    "T-5-05-message-credible",
+    "T-5-05-mission-beneficial",
+    "T-5-06-helpers-productive",
+    "T-5-09-return-prompt",
+    "T-5-09-study-sound",
+    "T-6-04-resources-moderate-estate",
+    "T-6-05-message-credible",
+    "T-6-06-helpers-reliable",
+    "T-6-08-estate-small",
+    "T-6-09-return-delayed",
+    "T-7-04-resources-valuable-estate",
+    "T-7-05-message-credible",
+    "T-7-05-recognition-high",
+    "T-7-06-helpers-numerous",
+    "T-7-08-estate-valuable",
+    "T-7-09-return-prompt",
+    "T-7-10-role-gainful",
+    "T-7-11-friends-increasing",
+    "T-8-03-travel-pleasant",
+    "T-8-05-message-credible",
+    "T-8-05-mission-honoured",
+    "T-8-06-helpers-productive",
+    "T-8-08-estate-valuable",
+    "T-8-09-study-quick-understanding",
+    "T-8-11-friends-increasing",
+    "T-9-02-resources-scarce",
+    "T-9-03-travel-difficult",
+    "T-9-04-resources-absent-estate",
+    "T-9-05-message-misleading",
+    "T-9-06-helpers-unproductive",
+    "T-9-08-estate-none",
+    "T-9-11-friends-absent",
+    "T-A-03-travel-none",
+    "T-A-05-message-misleading",
+    "T-A-05-recognition-absent",
+    "T-A-06-helpers-costly",
+    "T-A-08-estate-depleted",
+    "T-A-10-role-costly",
+    "T-B-04-resources-small-fertile",
+    "T-B-05-mission-absent",
+    "T-B-06-helpers-productive",
+    "T-B-08-estate-small-sufficient",
+    "T-B-09-travel-few",
+    "T-C-03-travel-difficulty-passed",
+    "T-C-05-mission-esteem-little-gain",
+    "T-C-05-recognition-brief",
+    "T-C-06-helpers-loyal-slow",
+    "T-C-08-estate-hard-claim",
+    "T-C-09-study-unfinished",
+    "T-D-03-travel-difficult",
+    "T-D-04-resources-disputed-holdings",
+    "T-D-06-helpers-productive",
+    "T-D-08-estate-none",
+    "T-D-09-travel-difficulty-passed",
+    "T-D-10-role-unstable-power",
+    "T-D-11-friends-conditional-favour",
+    "T-F-04-resources-productive-land",
+    "T-F-05-mission-distant",
+    "T-F-06-helpers-productive",
+    "T-F-08-estate-valuable",
+    "T-F-09-study-language-education"
+  ],
+  "textDraws": 34304,
+  "uniqueTexts": {
+    "el": 33694,
+    "en": 33694
+  },
+  "stats": {
+    "general": {
+      "semantic": 43362,
+      "repeat": 0.000028850045055150986
+    },
+    "direction": {
+      "semantic": 9051,
+      "repeat": 0.0001315772533416748
+    },
+    "initiative": {
+      "semantic": 18598,
+      "repeat": 0.000057425349950790405
+    },
+    "commitment": {
+      "semantic": 15552,
+      "repeat": 0.00006723403930664062
+    },
+    "resources": {
+      "semantic": 14799,
+      "repeat": 0.00007320195436477661
+    },
+    "lost": {
+      "semantic": 47312,
+      "repeat": 0.000025593675673007965
+    },
+    "earnings": {
+      "semantic": 15334,
+      "repeat": 0.00006908178329467773
+    },
+    "creative-fees": {
+      "semantic": 16128,
+      "repeat": 0.00007027387619018555
+    },
+    "local": {
+      "semantic": 14499,
+      "repeat": 0.00007545202970504761
+    },
+    "kin": {
+      "semantic": 17144,
+      "repeat": 0.00006608664989471436
+    },
+    "trust": {
+      "semantic": 16762,
+      "repeat": 0.0000665225088596344
+    },
+    "moving": {
+      "semantic": 8082,
+      "repeat": 0.00012534856796264648
+    },
+    "upkeep": {
+      "semantic": 15584,
+      "repeat": 0.00006699562072753906
+    },
+    "hidden": {
+      "semantic": 14209,
+      "repeat": 0.00007844716310501099
+    },
+    "roots": {
+      "semantic": 18462,
+      "repeat": 0.00006379745900630951
+    },
+    "message": {
+      "semantic": 14258,
+      "repeat": 0.00007870793342590332
+    },
+    "commission": {
+      "semantic": 17892,
+      "repeat": 0.000058360397815704346
+    },
+    "audience": {
+      "semantic": 15488,
+      "repeat": 0.00006771087646484375
+    },
+    "young-project": {
+      "semantic": 16131,
+      "repeat": 0.00006292015314102173
+    },
+    "routine": {
+      "semantic": 14722,
+      "repeat": 0.00007355213165283203
+    },
+    "handover": {
+      "semantic": 15427,
+      "repeat": 0.00006818771362304688
+    },
+    "delegation": {
+      "semantic": 8160,
+      "repeat": 0.00012302398681640625
+    },
+    "shared-rhythm": {
+      "semantic": 16256,
+      "repeat": 0.00006198883056640625
+    },
+    "new-union": {
+      "semantic": 48864,
+      "repeat": 0.00002422928810119629
+    },
+    "repair": {
+      "semantic": 16021,
+      "repeat": 0.0000779125839471817
+    },
+    "terms": {
+      "semantic": 15792,
+      "repeat": 0.00007437914609909058
+    },
+    "mediation": {
+      "semantic": 15354,
+      "repeat": 0.0000689774751663208
+    },
+    "cohabitation": {
+      "semantic": 16256,
+      "repeat": 0.00006198883056640625
+    },
+    "estate": {
+      "semantic": 15744,
+      "repeat": 0.00006580352783203125
+    },
+    "common-tools": {
+      "semantic": 17264,
+      "repeat": 0.0000711679458618164
+    },
+    "distribution": {
+      "semantic": 22364,
+      "repeat": 0.00005712173879146576
+    },
+    "distant": {
+      "semantic": 8177,
+      "repeat": 0.00012251734733581543
+    },
+    "return": {
+      "semantic": 15448,
+      "repeat": 0.0000680088996887207
+    },
+    "study": {
+      "semantic": 14720,
+      "repeat": 0.00007343292236328125
+    },
+    "mentor": {
+      "semantic": 15479,
+      "repeat": 0.00006777793169021606
+    },
+    "dream": {
+      "semantic": 14230,
+      "repeat": 0.00007856637239456177
+    },
+    "job": {
+      "semantic": 14840,
+      "repeat": 0.0000727921724319458
+    },
+    "role": {
+      "semantic": 15464,
+      "repeat": 0.0000680685043334961
+    },
+    "decision": {
+      "semantic": 13928,
+      "repeat": 0.00008141249418258667
+    },
+    "vocation": {
+      "semantic": 8108,
+      "repeat": 0.0001245737075805664
+    },
+    "friends": {
+      "semantic": 14679,
+      "repeat": 0.0000737607479095459
+    },
+    "referral": {
+      "semantic": 16514,
+      "repeat": 0.00007088109850883484
+    },
+    "team-support": {
+      "semantic": 15488,
+      "repeat": 0.00006771087646484375
+    },
+    "networks": {
+      "semantic": 15198,
+      "repeat": 0.00006987154483795166
+    },
+    "obstruction": {
+      "semantic": 16114,
+      "repeat": 0.00006304681301116943
+    },
+    "exit": {
+      "semantic": 14288,
+      "repeat": 0.00007706880569458008
+    },
+    "opposition": {
+      "semantic": 7330,
+      "repeat": 0.0001482069492340088
+    },
+    "shipment": {
+      "semantic": 16173,
+      "repeat": 0.00006260722875595093
+    },
+    "recognition": {
+      "semantic": 15448,
+      "repeat": 0.0000680387020111084
+    },
+    "scholar-field": {
+      "semantic": 4064,
+      "repeat": 0.000247955322265625
+    },
+    "slow-case": {
+      "semantic": 15102,
+      "repeat": 0.00007125735282897949
+    },
+    "place-new-work": {
+      "semantic": 52460,
+      "repeat": 0.00002267397940158844
+    },
+    "garden": {
+      "semantic": 17784,
+      "repeat": 0.000059932470321655273
+    },
+    "terms-delay": {
+      "semantic": 4358,
+      "repeat": 0.0002580881118774414
+    },
+    "confidential": {
+      "semantic": 43976,
+      "repeat": 0.000028461217880249023
+    },
+    "written": {
+      "semantic": 15476,
+      "repeat": 0.00006824731826782227
+    },
+    "trade": {
+      "semantic": 17143,
+      "repeat": 0.0000651925802230835
+    },
+    "coastal": {
+      "semantic": 8026,
+      "repeat": 0.0001271069049835205
+    },
+    "settled-base": {
+      "semantic": 15744,
+      "repeat": 0.00006580352783203125
+    },
+    "work-with-words": {
+      "semantic": 7317,
+      "repeat": 0.00014886260032653809
+    },
+    "delegate-away": {
+      "semantic": 15427,
+      "repeat": 0.00006821006536483765
+    },
+    "visit-family": {
+      "semantic": 11396,
+      "repeat": 0.00011459877714514732
+    },
+    "settlement-letter": {
+      "semantic": 13868,
+      "repeat": 0.00008189678192138672
+    },
+    "friend-recommend": {
+      "semantic": 15672,
+      "repeat": 0.00006636977195739746
+    },
+    "repair-building": {
+      "semantic": 17732,
+      "repeat": 0.00007003359496593475
+    },
+    "on-record": {
+      "semantic": 14330,
+      "repeat": 0.00007717311382293701
+    },
+    "stalled-study": {
+      "semantic": 15376,
+      "repeat": 0.00006854534149169922
+    }
+  }
+}

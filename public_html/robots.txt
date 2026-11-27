@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /_private/
+Sitemap: https://geomancy.dos.gr/sitemap.xml

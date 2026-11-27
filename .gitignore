@@ -1,0 +1,9 @@
+**/_private/runtime/
+**/php.ini
+**/.user.ini
+**/.env*
+**/__pycache__/
+*.log
+dist/
+public_html/corresponding-source.zip
+package.json
