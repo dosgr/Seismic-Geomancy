@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this software, cite the DOI of the archived version you used.
+type: software
+title: Seismic Geomancy – Σεισμική Γεωμαντεία
+authors:
+- family-names: Kekempanos
+  given-names: Lykourgos
+doi: 10.5281/zenodo.24962100
+repository-code: https://github.com/dosgr/Seismic-Geomancy
+url: https://geomancy.dos.gr/
